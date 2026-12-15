@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>Tic Tac Toe</h1>
+        <p class="subtitle">Challenge Your Friend or AI</p>
+
+        <div class="mode-selection">
+            <button id="friendMode" class="mode-btn active">
+                Play with Friend
+            </button>
+
+            <button id="aiMode" class="mode-btn">
+                Play with AI
+            </button>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score">
+                <h3 id="playerXName">Player X</h3>
+                <span id="scoreX">0</span>
+            </div>
+
+            <div class="score">
+                <h3 id="playerOName">Player O</h3>
+                <span id="scoreO">0</span>
+            </div>
+        </div>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <div class="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+
+        <button id="restart">Restart Game</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
